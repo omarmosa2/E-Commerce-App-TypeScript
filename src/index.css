@@ -1,0 +1,47 @@
+/* app.css */
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    /* light */
+    --color-main: #0AAD0A;
+    --color-light: white;
+    --color-blue: #1976D2;
+    --color-secondary: #C7D5F1;
+    /* dark */
+    --color-main-dark: #057a05;
+    --color-secondary-dark: #243c5a;
+    --color-dark: #111827;
+}
+
+.dark .slick-dots li button:before {
+    color: white !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--color-blue);
+    border-radius: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.dark .active {
+    background-color: #1e2939;
+}
+
+.active {
+    background-color: #f6f3f4;
+}
